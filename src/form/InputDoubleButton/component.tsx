@@ -83,6 +83,7 @@ class Component extends React.Component<$Props, $State> {
         >
           {labelTrue}
         </Button>
+
         <Button
           color={!value ? 'danger' : 'secondary'}
           disabled={disabled}
@@ -117,12 +118,15 @@ class Component extends React.Component<$Props, $State> {
             <Label>
               {label}
             </Label>
+
             <br />
           </>
         )}
+
         <ButtonGroup className={className}>
           {this.renderButtons()}
         </ButtonGroup>
+
         <AvInput
           checked={value}
           name={name}

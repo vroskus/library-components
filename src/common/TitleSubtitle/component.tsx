@@ -23,6 +23,7 @@ const Component = function ({
       <h4 className={'mb-0'}>
         {title}
       </h4>
+
       {subTitle && (
         <small className={'d-block text-muted lh-1 mt-1'}>
           {subTitle}

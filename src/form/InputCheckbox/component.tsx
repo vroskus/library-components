@@ -55,7 +55,8 @@ class Component extends React.Component<$Props, $State> {
     this.onChange = props.onChange ? _.debounce(
       props.onChange,
       debounceDuration,
-    ) : () => {};
+    ) : () => {
+    };
   }
 
   componentDidUpdate(prevProps: $Props) {
@@ -79,9 +80,11 @@ class Component extends React.Component<$Props, $State> {
     return (
       <p className={'mb-0'}>
         {label}
+
         {description && (
           <>
             <br />
+
             <small className={'d-block text-muted lh-1'}>
               {description}
             </small>
@@ -117,6 +120,7 @@ class Component extends React.Component<$Props, $State> {
           type={'checkbox'}
           value={value}
         />
+
         <span className={iconClass || 'fa fa-check'} />
       </>
     );
@@ -141,8 +145,10 @@ class Component extends React.Component<$Props, $State> {
           htmlFor={id}
         >
           {this.renderInput(id)}
+
           {this.renderLabel()}
         </label>
+
         {stringify === true && (
           <AvInput
             name={name}

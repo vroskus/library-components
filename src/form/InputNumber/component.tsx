@@ -120,6 +120,7 @@ class Component extends React.Component<$Props, $State> {
             {label}
           </Label>
         )}
+
         <AvInput
           disabled={disabled}
           max={max}
@@ -131,6 +132,7 @@ class Component extends React.Component<$Props, $State> {
           type={'number'}
           value={stringValue}
         />
+
         <AvInput
           name={name}
           style={{

@@ -50,7 +50,8 @@ class Component extends React.Component<$Props, $State> {
     this.onChange = props.onChange ? _.debounce(
       props.onChange,
       debounceDuration,
-    ) : () => {};
+    ) : () => {
+    };
   }
 
   componentDidUpdate(prevProps: $Props) {
@@ -96,6 +97,7 @@ class Component extends React.Component<$Props, $State> {
             {label}
           </Label>
         )}
+
         <ReactQuill
           onChange={(newValue) => this.setValue(newValue)}
           style={{
@@ -103,6 +105,7 @@ class Component extends React.Component<$Props, $State> {
           }}
           value={value || undefined}
         />
+
         <AvInput
           name={name}
           style={{

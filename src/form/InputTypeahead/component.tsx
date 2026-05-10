@@ -77,7 +77,8 @@ class Component extends React.Component<$Props, $State> {
 
     this.state = {
       loading: false,
-      options: [],
+      options: [
+      ],
       value: props.value,
     };
 
@@ -165,6 +166,7 @@ class Component extends React.Component<$Props, $State> {
             {label}
           </Label>
         ) : null}
+
         <AsyncTypeahead
           filterBy={() => true}
           id={name}
@@ -213,7 +215,8 @@ class Component extends React.Component<$Props, $State> {
               options: cleanOptions,
             });
           }}
-          onSearch={() => {}}
+          onSearch={() => {
+          }}
           options={options}
           // @ts-expect-error ref
           ref={this.wrapperRef}
@@ -223,7 +226,7 @@ class Component extends React.Component<$Props, $State> {
             ...inputProps
           }) => (
             <AvInput
-              // eslint-disable-next-line
+              /* eslint-disable-next-line react/jsx-props-no-spreading */
               {...inputProps}
               autoComplete={'off'}
               label={label}

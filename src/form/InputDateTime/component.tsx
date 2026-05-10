@@ -227,6 +227,7 @@ class Component extends React.Component<$Props, $State> {
             {label}
           </Label>
         )}
+
         <InputGroup>
           <AvInput
             disabled={disabled}
@@ -238,6 +239,7 @@ class Component extends React.Component<$Props, $State> {
             }}
             value={stringValue}
           />
+
           <AvInput
             name={name}
             style={{
@@ -245,6 +247,7 @@ class Component extends React.Component<$Props, $State> {
             }}
             value={dateValue}
           />
+
           <Button
             color={'default'}
             onClick={() => {

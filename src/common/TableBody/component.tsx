@@ -27,7 +27,9 @@ const LoadingLines = function ({
 }: {
   qty?: number;
 }) {
-  return ([...Array(qty || defaultLinesQuantity)].map((e, i) => (
+  return ([
+    ...Array(qty || defaultLinesQuantity),
+  ].map((e, i) => (
     <tr key={`row_${String(i)}`}>
       <td colSpan={100}>
         <div className={'TableBody-empty'} />
@@ -52,6 +54,7 @@ const Empty = function ({
   );
 };
 
+/* eslint-disable-next-line react/no-multi-comp */
 const Content = function ({
   children,
   empty,
@@ -66,6 +69,7 @@ const Content = function ({
   ) : children);
 };
 
+/* eslint-disable-next-line react/no-multi-comp */
 const Component = function ({
   appending,
   children,
@@ -89,6 +93,7 @@ const Component = function ({
           >
             {children}
           </Content>
+
           {appending === true && (
             <LoadingLines
               qty={loadingLinesQuantity}

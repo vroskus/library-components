@@ -68,13 +68,12 @@ class Component extends React.Component<$Props, $State> {
       return React.cloneElement(
         children,
         {
-          // @ts-ignore
           onClick: () => this.toggle(),
         },
       );
     }
 
-    // @ts-ignore
+    // @ts-expect-error react
     return children;
   }
 
@@ -98,6 +97,7 @@ class Component extends React.Component<$Props, $State> {
     return (
       <>
         {this.childrenWithToggleHandler()}
+
         <Modal
           centered
           className={'DeleteDialog'}
@@ -113,9 +113,11 @@ class Component extends React.Component<$Props, $State> {
               title={title}
             />
           </ModalHeader>
+
           <ModalBody>
             {content}
           </ModalBody>
+
           <ModalFooter>
             <Button
               color={'danger'}
@@ -124,6 +126,7 @@ class Component extends React.Component<$Props, $State> {
             >
               {buttonTitle || labelConfirmButton}
             </Button>
+
             <Button
               color={'secondary'}
               id={'dialog-close-button'}

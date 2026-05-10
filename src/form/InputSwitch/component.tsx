@@ -85,6 +85,7 @@ class Component extends React.Component<$Props, $State> {
             role={'switch'}
             type={'checkbox'}
           />
+
           {label && (
             <label
               className={'form-check-label'}
@@ -94,6 +95,7 @@ class Component extends React.Component<$Props, $State> {
             </label>
           )}
         </div>
+
         <AvInput
           checked={value}
           disabled={disabled}

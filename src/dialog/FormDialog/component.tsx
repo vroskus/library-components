@@ -80,13 +80,12 @@ class Component extends React.Component<$Props, $State> {
       return React.cloneElement(
         children,
         {
-          // @ts-ignore
           onClick: () => this.toggle(),
         },
       );
     }
 
-    // @ts-ignore
+    // @ts-expect-error react
     return children;
   }
 
@@ -114,6 +113,7 @@ class Component extends React.Component<$Props, $State> {
     return (
       <>
         {this.childrenWithToggleHandler()}
+
         <Modal
           backdrop={'static'}
           centered
@@ -148,6 +148,7 @@ class Component extends React.Component<$Props, $State> {
                 title={title}
               />
             </ModalHeader>
+
             <ModalBody
               style={overflowControl ? {
                 maxHeight: 'calc(100vh - 210px)',
@@ -156,12 +157,14 @@ class Component extends React.Component<$Props, $State> {
             >
               {content}
             </ModalBody>
+
             <ModalFooter>
               {leftButtons && (
                 <div className={'mr-auto'}>
                   {leftButtons}
                 </div>
               )}
+
               <div>
                 <Button
                   className={'mr-1'}
@@ -172,6 +175,7 @@ class Component extends React.Component<$Props, $State> {
                 >
                   {labelConfirmButton}
                 </Button>
+
                 <Button
                   color={'secondary'}
                   id={'dialog-close-button'}

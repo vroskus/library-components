@@ -41,9 +41,11 @@ const Component = function ({
           <span>
             {titleButton}
           </span>
+
           {iconClass && (
             <em className={`${iconClass} mr-2`} />
           )}
+
           <div>
             <TitleSubtitle
               subTitle={description}
@@ -51,6 +53,7 @@ const Component = function ({
             />
           </div>
         </div>
+
         {rightButtons && (
           <div className={'d-flex flex-grow-0 pl-3'}>
             {rightButtons}

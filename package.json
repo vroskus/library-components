@@ -25,10 +25,10 @@
   },
   "dependencies": {
     "availity-reactstrap-validation": "^2.7.1",
-    "axios": "^1.13.2",
-    "lodash": "^4.17.21",
+    "axios": "^1.16.0",
+    "lodash": "^4.18.1",
     "moment": "^2.30.1",
-    "moment-timezone": "^0.6.0",
+    "moment-timezone": "^0.6.2",
     "react": "^18.3.1",
     "react-bootstrap-typeahead": "^6.4.1",
     "react-datetime": "^3.3.1",
@@ -39,16 +39,16 @@
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/lodash": "^4.17.21",
+    "@types/lodash": "^4.17.24",
     "@types/moment": "^2.13.0",
-    "@types/node": "^25.0.9",
+    "@types/node": "^25.6.2",
     "@types/react": "^18.3.3",
-    "@vroskus/eslint-config": "^1.0.30",
+    "@vroskus/eslint-config": "^1.1.3",
     "copyfiles": "^2.4.1",
-    "jest": "^30.2.0",
+    "jest": "^30.4.2",
     "jest-coverage-thresholds-bumper": "^1.1.0",
-    "ts-jest": "^29.4.6",
-    "typescript": "^5.9.3"
+    "ts-jest": "^29.4.9",
+    "typescript": "^6.0.3"
   },
   "resolutions": {
     "react": "18.2.0"

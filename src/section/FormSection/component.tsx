@@ -111,11 +111,13 @@ class Component extends React.Component<$Props, $State> {
                 {confirm.labelHeader}
               </p>
             </ModalHeader>
+
             <ModalBody>
               <p>
                 {confirm.labelContent}
               </p>
             </ModalBody>
+
             <ModalFooter>
               <Button
                 color={'warning'}
@@ -129,6 +131,7 @@ class Component extends React.Component<$Props, $State> {
               >
                 {confirm.labelConfirmButton || 'Confirm'}
               </Button>
+
               <Button
                 color={'secondary'}
                 onClick={() => this.setState({
@@ -176,6 +179,7 @@ class Component extends React.Component<$Props, $State> {
       <Row>
         <Col className={'border-thin-top text-right pt-2'}>
           {this.renderClearButton()}
+
           <Button
             color={!changed ? 'default' : buttonColor || 'success'}
             disabled={!changed}
@@ -218,6 +222,7 @@ class Component extends React.Component<$Props, $State> {
           }}
         >
           {!clear && fields}
+
           {this.renderButtons(formId)}
         </AvForm>
       </CardBody>
@@ -248,7 +253,9 @@ class Component extends React.Component<$Props, $State> {
             title={headerTitle}
           />
         )}
+
         {this.renderContent()}
+
         {confirm && this.renderConfirmDialog()}
       </Card>
     );

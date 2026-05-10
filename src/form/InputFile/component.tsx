@@ -239,6 +239,7 @@ class Component extends React.Component<$Props, $State> {
             small={`${imageThumbDirUrl || ''}/${value || ''}`}
           />
         </div>
+
         <div className={'input-group-append'}>
           {this.renderChangeFileButton()}
         </div>
@@ -259,7 +260,8 @@ class Component extends React.Component<$Props, $State> {
       value,
     } = this.state;
 
-    let acceptStack: Array<string> = [];
+    let acceptStack: Array<string> = [
+    ];
 
     if (accept) {
       accept.forEach((i) => {
@@ -313,6 +315,7 @@ class Component extends React.Component<$Props, $State> {
             <em className={iconClass || 'icon-doc'} />
           </span>
         </div>
+
         <div className={'form-control'}>
           <a
             href={`${fileDirUrl}/${value || ''}`}
@@ -322,6 +325,7 @@ class Component extends React.Component<$Props, $State> {
             {labelFile}
           </a>
         </div>
+
         <div className={'input-group-append'}>
           {this.renderChangeFileButton()}
         </div>
@@ -356,6 +360,7 @@ class Component extends React.Component<$Props, $State> {
     return (
       <>
         {value ? this.renderValue() : this.renderInput()}
+
         <AvInput
           name={name}
           style={{
@@ -390,11 +395,13 @@ class Component extends React.Component<$Props, $State> {
             {label}
           </Label>
         )}
+
         {loading ? (
           <div className={'form-control py-0 text-center'}>
             <Spinner color={'primary'} />
           </div>
         ) : this.renderContent()}
+
         <FormFeedback>
           {errorMessage}
         </FormFeedback>

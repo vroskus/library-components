@@ -83,6 +83,7 @@ class Component extends React.Component<$OptionalProps> {
         <div className={'text-nowrap'}>
           {viewText}
         </div>
+
         <small className={'text-muted text-nowrap'}>
           {dateText}
         </small>
@@ -102,7 +103,9 @@ class Component extends React.Component<$OptionalProps> {
       value,
     } = this.props;
 
-    return value ? this.renderDateTd() : <td />;
+    return value ? this.renderDateTd() : (
+      <td />
+    );
   }
 }
 

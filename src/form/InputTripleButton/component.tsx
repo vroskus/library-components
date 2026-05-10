@@ -86,6 +86,7 @@ class Component extends React.Component<$Props, $State> {
           >
             {labelDisabled}
           </Button>
+
           <Button
             color={'success'}
             disabled={disabled}
@@ -100,6 +101,7 @@ class Component extends React.Component<$Props, $State> {
           >
             {labelEnabled}
           </Button>
+
           <Button
             color={'warning'}
             disabled={disabled}
@@ -115,6 +117,7 @@ class Component extends React.Component<$Props, $State> {
             {labelRequired}
           </Button>
         </ButtonGroup>
+
         <AvInput
           disabled={disabled}
           name={name}

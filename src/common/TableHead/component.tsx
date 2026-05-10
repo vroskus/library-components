@@ -141,6 +141,7 @@ class Component extends React.Component<$Props, $State> {
         }}
       >
         {item.name}
+
         {this.renderIcon(index)}
       </th>
     );

@@ -49,7 +49,8 @@ class Component extends React.Component<$Props, $State> {
 
     this.state = {
       value: _.map(
-        props.value || [],
+        props.value || [
+        ],
         'id',
       ),
     };
@@ -66,7 +67,8 @@ class Component extends React.Component<$Props, $State> {
     )) {
       this.setState({
         value: _.map(
-          value || [],
+          value || [
+          ],
           'id',
         ),
       });
@@ -100,7 +102,9 @@ class Component extends React.Component<$Props, $State> {
 
             const newValue: Array<string> = _.xor(
               value,
-              [toggleValue],
+              [
+                toggleValue,
+              ],
             );
 
             this.setState({

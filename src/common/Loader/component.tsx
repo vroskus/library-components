@@ -78,6 +78,7 @@ class Component extends React.Component<$Props> {
         className={`${componentClassName} ${loading === true ? 'position-relative' : ''}`}
       >
         {children}
+
         {loading === true && (
           <div
             className={'Loader-overlay d-flex align-items-center position-absolute w-100'}

@@ -43,7 +43,7 @@ const defaultSize: number = 420;
 const defaultPenWidth: number = 3;
 const widePenWidth: number = 10;
 
-/* eslint-disable complexity */
+/* eslint-disable-next-line complexity */
 const Component = function ({
   height,
   label,
@@ -52,34 +52,48 @@ const Component = function ({
   value,
   width,
 }: $Props): $Component<$Props> {
-  const [divRef, {
-    changePenColor,
-    changePenWidth,
-    clear,
-    getSvgXML,
-    instance,
-    undo,
-  }] = useSvgDrawing({
+  const [
+    divRef,
+    {
+      changePenColor,
+      changePenWidth,
+      clear,
+      getSvgXML,
+      instance,
+      undo,
+    },
+  ] = useSvgDrawing({
     penColor: 'black',
     penWidth: 3,
   });
 
-  const [xml, setXml] = useState('');
-  const [color, setColor] = useState(Color.black);
+  const [
+    xml,
+    setXml,
+  ] = useState('');
+  const [
+    color,
+    setColor,
+  ] = useState(Color.black);
 
   const setPenColor = useCallback(
     (v) => {
       changePenColor(v);
       setColor(v);
     },
-    [changePenColor, setColor],
+    [
+      changePenColor,
+      setColor,
+    ],
   );
 
   const setPenWidth = useCallback(
     (v) => {
       changePenWidth(v);
     },
-    [changePenWidth],
+    [
+      changePenWidth,
+    ],
   );
 
   const handleChangeXML = useCallback(
@@ -94,7 +108,10 @@ const Component = function ({
         }
       }
     },
-    [getSvgXML, onChange],
+    [
+      getSvgXML,
+      onChange,
+    ],
   );
 
   if (instance && value && xml === '') {
@@ -116,6 +133,7 @@ const Component = function ({
           {label}
         </Label>
       )}
+
       <div
         className={'mb-1'}
         style={{
@@ -130,6 +148,7 @@ const Component = function ({
           style={style}
         />
       </div>
+
       <ButtonGroup className={'d-flex mb-3'}>
         <Button
           active={color === Color.black}
@@ -146,6 +165,7 @@ const Component = function ({
             }}
           />
         </Button>
+
         <Button
           active={color === Color.red}
           className={'w-100'}
@@ -161,6 +181,7 @@ const Component = function ({
             }}
           />
         </Button>
+
         <Button
           active={color === Color.green}
           className={'w-100'}
@@ -176,6 +197,7 @@ const Component = function ({
             }}
           />
         </Button>
+
         <Button
           active={color === Color.white}
           className={'w-100'}
@@ -186,12 +208,14 @@ const Component = function ({
         >
           <em className={'fa fa-eraser'} />
         </Button>
+
         <Button
           className={'w-100'}
           onClick={undo}
         >
           <em className={'fa fa-undo'} />
         </Button>
+
         <Button
           className={'w-100'}
           onClick={clear}
@@ -199,6 +223,7 @@ const Component = function ({
           <em className={'fa fa-trash-alt'} />
         </Button>
       </ButtonGroup>
+
       <AvInput
         name={name}
         style={{
