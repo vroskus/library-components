@@ -42,10 +42,10 @@ type $OptionalProps = {
 };
 
 type $Props = $OptionalProps & {
-  fields: $Component<unknown>;
+  content: $Component<unknown>;
   id: string;
   labelClearButton: string;
-  labelSaveButton: string;
+  labelConfirmButton: string;
   onAction: (arg0: $Item) => unknown;
 };
 
@@ -172,7 +172,7 @@ class Component extends React.Component<$Props, $State> {
     const {
       buttonColor,
       changed,
-      labelSaveButton,
+      labelConfirmButton,
     } = this.props;
 
     return (
@@ -187,7 +187,7 @@ class Component extends React.Component<$Props, $State> {
             outline={!changed}
             type={'submit'}
           >
-            {labelSaveButton}
+            {labelConfirmButton}
           </Button>
         </Col>
       </Row>
@@ -197,7 +197,7 @@ class Component extends React.Component<$Props, $State> {
   renderContent() {
     const {
       confirm,
-      fields,
+      content,
       id,
       onAction,
     } = this.props;
@@ -221,7 +221,7 @@ class Component extends React.Component<$Props, $State> {
             }
           }}
         >
-          {!clear && fields}
+          {!clear && content}
 
           {this.renderButtons(formId)}
         </AvForm>
